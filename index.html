@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TableBridge — Privacy Policy</title>
+<style>
+  body { font-family: Georgia, 'Times New Roman', serif; max-width: 720px;
+         margin: 3rem auto; padding: 0 1.25rem; line-height: 1.65; color: #1a2b2b; }
+  h1 { font-size: 1.8rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2.2rem; color: #0f766e; }
+  .meta { color: #667; font-size: .9rem; margin-bottom: 2rem; }
+  code { background: #f0f4f4; padding: .1rem .35rem; border-radius: 4px; font-size: .9em; }
+</style>
+</head>
+<body>
+
+<h1>TableBridge — Privacy Policy</h1>
+<p class="meta">Effective date: July 5, 2026 · Contact: chandanyadav.developer@gmail.com</p>
+
+<p>TableBridge ("the app", "we") is a Shopify application that synchronizes a
+merchant's store data into the merchant's own Airtable base. This policy
+describes what data the app handles and how.</p>
+
+<h2>What we store</h2>
+<p>For each installed shop, the app stores:</p>
+<ul>
+  <li><strong>Shopify access credentials</strong> issued during installation,
+      used to read your store's data via Shopify's API.</li>
+  <li><strong>Your Airtable personal access token</strong>, encrypted at rest
+      with AES-256-GCM. It is never displayed again after you save it and is
+      never sent to your browser.</li>
+  <li><strong>Connection settings</strong>: the selected Airtable base, sync
+      preferences, and timestamps of sync activity.</li>
+  <li><strong>Sync activity logs</strong>: short status messages such as
+      "Products synced: 17". These contain no customer personal data.</li>
+</ul>
+
+<h2>What we do not store</h2>
+<p>The app keeps <strong>no copy of your products, orders, or customers</strong>.
+Store data is read from Shopify and written directly into the Airtable base
+you control. During synchronization, individual records pass through the
+app's processing queue transiently and are deleted from it once written to
+Airtable, typically within seconds.</p>
+
+<h2>Customer personal data</h2>
+<p>By default, the app excludes customer personal information (such as names
+and email addresses) from synced order records. A merchant may explicitly
+enable an optional setting to include customer name and email on order rows
+in their own Airtable base. When enabled, that data is transmitted to
+Airtable and is governed by the merchant's and Airtable's own policies; the
+app still retains no copy beyond transient processing.</p>
+
+<h2>Where data is processed</h2>
+<p>The app is hosted on Railway (cloud infrastructure). Data is exchanged
+with Shopify and with Airtable via their APIs, over encrypted (HTTPS)
+connections, solely to provide the synchronization service. We do not sell
+data, share it with advertisers, or use it for any purpose other than
+operating the app.</p>
+
+<h2>Data deletion</h2>
+<ul>
+  <li><strong>Disconnecting Airtable</strong> in the app's settings deletes
+      your stored token immediately.</li>
+  <li><strong>Uninstalling the app</strong> deletes all stored data for your
+      shop — credentials, settings, queue, and logs.</li>
+  <li>The app implements Shopify's mandatory privacy webhooks
+      (<code>customers/data_request</code>, <code>customers/redact</code>,
+      <code>shop/redact</code>) and honors them automatically.</li>
+  <li>Records already written to your Airtable base belong to you and remain
+      untouched — deletion there is under your control.</li>
+</ul>
+
+<h2>Data requests</h2>
+<p>Because the app stores no customer records, customer data access or
+deletion requests are fulfilled from your Shopify store and your Airtable
+base directly. For any questions about data held by the app, contact us at
+chandanyadav.developer@gmail.com and we will respond promptly.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes materially, the effective date above will be
+updated and significant changes will be noted in the app's listing or
+interface.</p>
+
+</body>
+</html>
